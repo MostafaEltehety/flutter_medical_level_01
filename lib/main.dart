@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_medical_level_01/pages/home.dart';
 import 'package:flutter_medical_level_01/pages/login.dart';
 import 'package:flutter_medical_level_01/pages/profile.dart';
+import 'package:flutter_medical_level_01/pages/signup.dart';
 
 void main() {
   runApp(const Start());
@@ -18,7 +19,8 @@ class Start extends StatelessWidget {
         "/": (context) => const StartPage(),
         "/login": (context) => const Login(),
         "/profile": (context) => const Profile(),
-        "home": (context) => const Home(),
+        "/home": (context) => const Home(),
+        "/signup": (context) => const Signup(),
       },
       debugShowCheckedModeBanner: false,
     );

@@ -143,7 +143,7 @@ class Login extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                      Text('Need an account?'),
-                    TextButton(onPressed: (){}, child: Text('Singup'))
+                    TextButton(onPressed: (){Navigator.pushNamed(context, "/signup");}, child: Text('Singup'))
                   ],
                  )
                 ],
